@@ -1,0 +1,37 @@
+.home-container {
+  display: flex;
+  height: 100vh;
+  align-items: center;
+  justify-content: space-around;
+  background: #f5f7fa;
+}
+
+.home-left {
+  max-width: 400px;
+}
+
+.home-left h1 {
+  font-size: 36px;
+  margin-bottom: 10px;
+}
+
+.home-left p {
+  font-size: 18px;
+  color: #555;
+}
+
+.upload-btn {
+  margin-top: 20px;
+  padding: 12px 25px;
+  font-size: 16px;
+  background: #4a90e2;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+}
+
+.home-right img {
+  width: 400px;
+  border-radius: 10px;
+}
